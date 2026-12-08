@@ -20,7 +20,7 @@ const author = authorInfo(d.author);
     <aside class="rd-side">
       <div class="rd-sticky">
         <a class="rd-back" href={indexUrl(lang)}>{t.allPosts}</a>
-        {toc.length > 0 && (
+        {toc.length > 1 && (
           <nav aria-label={t.contents}>
             <p class="rd-h">{t.contents}</p>
             <div class="rd-toc" data-toc>

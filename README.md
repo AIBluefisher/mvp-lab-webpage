@@ -140,7 +140,8 @@ host can serve that folder. No server, database or environment variables are nee
 ### Vercel (current host of mvp-lab.ai)
 
 `vercel.json` sets everything Vercel needs (framework Astro, `npm ci`, `npm run build`, output `dist/`,
-trailing slashes, and a one-week cache for `/splats/` and `/media/`), so it overrides older project settings.
+trailing slashes, a one-week cache for `/splats/` and `/media/`, and permanent redirects from the old Hugo
+site's `/posts/<slug>/` to `/blog/<slug>/`), so it overrides older project settings.
 
 1. **Connect the repo** (once): in Vercel, *Add New → Project → Import* `mvp-ai-lab/mvp-lab-webpage`.
    If the project already exists (it used to build the Hugo site), open *Settings → Build and Deployment* and

@@ -101,3 +101,6 @@
 /* figure grids written as tables of images */
 .rd-body td img { display: block; width: 100%; min-width: 180px; }
 .rd-body table:has(td img) td, .rd-body table:has(td img) th { white-space: normal; position: static; min-width: 0; }
+
+/* videos in posts (ported posts use raw <figure><video>) */
+.rd-body figure video { display: block; width: 100%; height: auto; border-radius: 10px; background: #000; box-shadow: 0 0 0 1px var(--line); }
